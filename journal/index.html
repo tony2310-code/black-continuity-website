@@ -70,11 +70,21 @@
 
   </style>
 <link rel="stylesheet" href="journal-reading.css">
+<style>
+/* First header link stays first in document and visual order. */
+.journal-home .journal-header-start{display:flex;align-items:center;flex-wrap:wrap;gap:0 .85rem;min-width:0}
+.journal-home .header-inner .journal-skip{display:inline-flex;align-items:center;min-height:44px;padding:0 .15rem;background:transparent;color:inherit;font:700 11px Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;text-decoration:underline;text-underline-offset:.2em}
+.journal-home .header-inner .journal-skip:hover{color:#eacb8a}
+.journal-home .header-inner .journal-skip:focus{outline:3px solid #f4cf84;outline-offset:3px;border-radius:2px}
+.journal-home #main{scroll-margin-top:.5rem}
+</style>
 </head>
 <body class="journal-home">
-  <a class="journal-skip" href="#main">Skip to content</a>
   <header><div class="wrap header-inner">
-    <a class="brand" href="https://blackcontinuity.com/index.html">BLACK CONTINUITY<br>PUBLISHING GROUP</a>
+    <div class="journal-header-start">
+      <a class="journal-skip" href="#main">Skip to content</a>
+      <a class="brand" href="https://blackcontinuity.com/index.html">BLACK CONTINUITY<br>PUBLISHING GROUP</a>
+    </div>
     <nav aria-label="Journal navigation"><a href="#latest">Browse the Journal</a><a href="#publishing-updates">Publishing Updates</a><a href="https://blackcontinuity.com/index.html#research">Research &amp; Sources</a><a href="https://blackcontinuity.com/index.html#join">Join BCPG</a></nav>
   </div></header>
   <main id="main" tabindex="-1">
@@ -132,7 +142,7 @@
         </a></li>
         <li class="journal-entry" id="article-eight-title"><span id="article" class="journal-anchor" aria-hidden="true"></span><a class="journal-card" tabindex="0" href="https://blackcontinuity.com/journal/nikki-giovanni-1970-letter-archive.html" aria-labelledby="card-number-08 card-title-08">
           <span class="journal-card-number" id="card-number-08">Article 08</span>
-          <h3 id="card-title-08">A Letter From 1970 Reveals Why Nikki Giovanni Saved Her Story</h3>
+          <h3 id="card-title-08">The 1970 Letter Behind Nikki Giovanni’s Archive</h3>
           <p>An unexpected letter, a decades-long archive, and the history of Black voices preserved for future generations.</p>
           <span class="journal-card-cue" aria-hidden="true">Read article <span>→</span></span>
         </a></li>
