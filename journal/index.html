@@ -47,6 +47,27 @@
     footer{padding:36px 0;border-top:1px solid #453a29;color:#b8ae9b;font:12px Arial,sans-serif}
     @media(max-width:760px){.grid{grid-template-columns:1fr}.header-inner{align-items:start;flex-direction:column}.hero{padding:75px 0}.story{padding:65px 5%}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+/* Journal index only. Shared article presentation is unchanged. */
+.journal-browse{padding:clamp(2.25rem,5vw,4.75rem) 0}
+.journal-browse h2#browse-heading{font-size:clamp(2.1rem,5vw,3.65rem);font-weight:500;line-height:1.08;margin:0 0 .45rem}
+.journal-browse-intro,.journal-browse-promise{font-size:1.1rem;line-height:1.6;color:#514537}
+.journal-card-grid{list-style:none;padding:0;margin:1.65rem 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:stretch}
+.journal-entry{min-width:0;position:relative;scroll-margin-top:1rem}
+.journal-anchor{display:block;position:absolute;inset:0 auto auto 0;scroll-margin-top:1rem}
+.journal-card{display:flex;box-sizing:border-box;min-height:100%;flex-direction:column;gap:.6rem;padding:clamp(1.1rem,2.4vw,1.65rem);border:1px solid #b39b77;color:#211910;background:#faf3e7;text-decoration:none;overflow-wrap:break-word}
+.journal-card-number{display:block;font:700 1.05rem/1.3 Arial,sans-serif;color:#6a481f}
+.journal-card h3{font-size:clamp(1.45rem,3vw,2rem);line-height:1.18;letter-spacing:-.017em;font-weight:500;margin:0;text-decoration:none}
+.journal-card p{margin:0 0 .35rem;font-size:1.075rem;line-height:1.6;color:#514537}
+.journal-card-cue{margin-top:auto;display:block;font:700 .96rem/1.5 Arial,sans-serif;color:#67451d}
+.journal-card-cue span{margin-left:.2rem}
+.journal-card:hover,.journal-card:focus{border-color:#754917;background:#efe1c7}
+.journal-card:hover .journal-card-cue,.journal-card:focus .journal-card-cue{text-decoration:underline;text-underline-offset:.22em}
+.journal-card:focus{outline:3px solid #754917;outline-offset:3px}
+@media(max-width:680px){.journal-card-grid{grid-template-columns:minmax(0,1fr)}}
+.journal-home .hero{padding:clamp(1.75rem,3.8vw,3.5rem) 0}
+.journal-home .hero .notice{margin-top:1.1rem}
+.journal-entry:focus-within{outline:3px solid #754917;outline-offset:3px}
+
   </style>
 <link rel="stylesheet" href="journal-reading.css">
 </head>
@@ -54,56 +75,75 @@
   <a class="journal-skip" href="#main">Skip to content</a>
   <header><div class="wrap header-inner">
     <a class="brand" href="https://blackcontinuity.com/index.html">BLACK CONTINUITY<br>PUBLISHING GROUP</a>
-    <nav aria-label="Journal navigation"><a href="#holiday-journals">Thanksgiving journal</a><a href="#latest">Earlier articles</a><a href="#publishing-updates">Publishing Updates</a><a href="https://blackcontinuity.com/index.html#research">Research &amp; Sources</a><a href="https://blackcontinuity.com/index.html#join">Join BCPG</a></nav>
+    <nav aria-label="Journal navigation"><a href="#latest">Browse the Journal</a><a href="#publishing-updates">Publishing Updates</a><a href="https://blackcontinuity.com/index.html#research">Research &amp; Sources</a><a href="https://blackcontinuity.com/index.html#join">Join BCPG</a></nav>
   </div></header>
   <main id="main" tabindex="-1">
     <section class="hero"><div class="wrap">
       <div class="kicker">BCPG Editorial · Historical Discovery</div>
       <h1>The Black<br>Continuity Journal</h1>
       <p>Stories worth bringing back into view. Explore historical discoveries, examine the evidence, and follow the work from research to publication.</p>
-      <div class="notice"><strong>Eight researched investigations are now published.</strong> New investigations will follow as they complete BCPG's historical verification and editorial review.</div>
+      <div class="notice">Nine articles. Start with Article 01 or choose a story below.</div>
     </div></section>
-    <section class="j-holidays" id="holiday-journals" aria-labelledby="holiday-heading"><div class="wrap">
-      <div class="kicker" style="color:#76511e">Thanksgiving journal</div>
-      <h2 id="holiday-heading">Read the Thanksgiving journal</h2>
-      <div class="grid"><section class="j-holiday-card"><h3><a href="thanksgiving-the-history-we-were-never-taught.html">Thanksgiving: The History We Were Never Taught</a></h3><p>A harvest gathering, a national holiday and the people whose stories are often left out.</p></section></div>
-    </div></section>
-    <section class="paper" id="latest"><div class="wrap">
-      <div class="kicker">Eight published investigations</div><h2 class="section-title">Explore the Journal</h2>
-      <div class="grid">
-        <a class="card" href="https://blackcontinuity.com/journal/who-received-britains-slavery-compensation.html"><small>Article 01 · Behind the Evidence</small><h3>Who Received Britain’s Slavery Compensation?</h3><p>Start with the compensation system and discover who stood to benefit.</p><strong>Read Article 1 →</strong></a>
-        <a class="card" href="https://blackcontinuity.com/journal/1826-jamaica-slavery-register-spring-garden.html"><small>Article 02 · Historical Discoveries</small><h3>Four Girls. One Jamaican Plantation.</h3><p>Meet four girls named in an 1826 Jamaica slavery register and explore what the records reveal.</p><strong>Read Article 2 →</strong></a>
-        <a class="card" href="https://blackcontinuity.com/journal/jacob-lawrence-great-migration-60-paintings.html"><small>Article 03 · Great Migration</small><h3>The Artist Who Painted Why Black Families Left the South</h3><p>Discover how Jacob Lawrence used 60 paintings to tell the story of families moving north.</p><strong>Read Article 3 →</strong></a>
-        <a class="card" href="https://blackcontinuity.com/journal/james-baldwin-letter-to-nephew-meaning-history.html"><small>Article 04 · James Baldwin</small><h3>Why James Baldwin Wrote a Letter to His Nephew About America</h3><p>Discover how a personal letter became a powerful message about family, identity and American history.</p><strong>Read Article 4 →</strong></a>
-      </div>
-      <section class="coming-soon" aria-labelledby="coming-article-title">
-        <div class="kicker">Article 05 · Published</div>
-        <h2 id="coming-article-title">Before Langston Hughes Became Famous, He Asked for Help</h2>
-        <p>A 1925 letter reveals the young writer balancing a hotel job, an educational goal, and the work of building a literary career.</p>
-        <a class="button" href="https://blackcontinuity.com/journal/langston-hughes-1925-letter-tuition.html">Read Article 5</a>
-        <p class="coming-note">Our newest investigation follows the historical record.</p>
-      </section>
-      <section class="coming-soon" aria-labelledby="article-six-title">
-        <div class="kicker">Article 06 · Published</div>
-        <h2 id="article-six-title">Why Toni Morrison Wrote Beloved: The True History Behind the Novel</h2>
-        <p>Margaret Garner's 1856 case, Frederick Douglass's response, and the historical record behind Toni Morrison's novel.</p>
-        <a class="button" href="https://blackcontinuity.com/journal/toni-morrison-beloved-margaret-garner-history.html">Read Article 6</a>
-        <p class="coming-note">Follow the original evidence and distinguish history from fiction.</p>
-      </section>
-      <section class="coming-soon" aria-labelledby="article-seven-title">
-        <div class="kicker">Article 07 · Published</div>
-        <h2 id="article-seven-title">Did Octavia Butler Predict America's Future?</h2>
-        <p>Explore the warnings Octavia Butler wrote into Parable of the Sower in 1993 and why readers still return to them in 2026.</p>
-        <a class="button" href="https://blackcontinuity.com/journal/octavia-butler-parable-of-the-sower-predictions.html">Read Article 7</a>
-        <p class="coming-note">A story about the future, the choices people make, and what we can still change.</p>
-      </section>
-      <section class="coming-soon" aria-labelledby="article-eight-title">
-        <div class="kicker">Article 08 · Published</div>
-        <h2 id="article-eight-title">A Letter From 1970 Reveals Why Nikki Giovanni Saved Her Story</h2>
-        <p>An unexpected letter, a decades-long archive, and the history of Black voices preserved for future generations.</p>
-        <a class="button" href="https://blackcontinuity.com/journal/nikki-giovanni-1970-letter-archive.html">Read Article 8</a>
-        <p class="coming-note">A researched investigation into Nikki Giovanni's papers, opened to the public in 2026.</p>
-      </section>
+    <section class="paper journal-browse" id="latest" aria-labelledby="browse-heading"><div class="wrap">
+      <h2 id="browse-heading">Browse the Journal</h2>
+      <p class="journal-browse-intro">Nine stories in publication order.</p>
+      <ol class="journal-card-grid" role="list">
+        <li class="journal-entry"><a class="journal-card" tabindex="0" href="https://blackcontinuity.com/journal/who-received-britains-slavery-compensation.html" aria-labelledby="card-number-01 card-title-01">
+          <span class="journal-card-number" id="card-number-01">Article 01</span>
+          <h3 id="card-title-01">Who Received Britain’s Slavery Compensation?</h3>
+          <p>Start with the compensation system and discover who stood to benefit.</p>
+          <span class="journal-card-cue" aria-hidden="true">Read article <span>→</span></span>
+        </a></li>
+        <li class="journal-entry"><a class="journal-card" tabindex="0" href="https://blackcontinuity.com/journal/1826-jamaica-slavery-register-spring-garden.html" aria-labelledby="card-number-02 card-title-02">
+          <span class="journal-card-number" id="card-number-02">Article 02</span>
+          <h3 id="card-title-02">Four Girls. One Jamaican Plantation.</h3>
+          <p>Meet four girls named in an 1826 Jamaica slavery register and explore what the records reveal.</p>
+          <span class="journal-card-cue" aria-hidden="true">Read article <span>→</span></span>
+        </a></li>
+        <li class="journal-entry"><a class="journal-card" tabindex="0" href="https://blackcontinuity.com/journal/jacob-lawrence-great-migration-60-paintings.html" aria-labelledby="card-number-03 card-title-03">
+          <span class="journal-card-number" id="card-number-03">Article 03</span>
+          <h3 id="card-title-03">The Artist Who Painted Why Black Families Left the South</h3>
+          <p>Discover how Jacob Lawrence used 60 paintings to tell the story of families moving north.</p>
+          <span class="journal-card-cue" aria-hidden="true">Read article <span>→</span></span>
+        </a></li>
+        <li class="journal-entry"><a class="journal-card" tabindex="0" href="https://blackcontinuity.com/journal/james-baldwin-letter-to-nephew-meaning-history.html" aria-labelledby="card-number-04 card-title-04">
+          <span class="journal-card-number" id="card-number-04">Article 04</span>
+          <h3 id="card-title-04">Why James Baldwin Wrote a Letter to His Nephew About America</h3>
+          <p>Discover how a personal letter became a powerful message about family, identity and American history.</p>
+          <span class="journal-card-cue" aria-hidden="true">Read article <span>→</span></span>
+        </a></li>
+        <li class="journal-entry" id="coming-article-title"><a class="journal-card" tabindex="0" href="https://blackcontinuity.com/journal/langston-hughes-1925-letter-tuition.html" aria-labelledby="card-number-05 card-title-05">
+          <span class="journal-card-number" id="card-number-05">Article 05</span>
+          <h3 id="card-title-05">Before Langston Hughes Became Famous, He Asked for Help</h3>
+          <p>A 1925 letter reveals the young writer balancing a hotel job, an educational goal, and the work of building a literary career.</p>
+          <span class="journal-card-cue" aria-hidden="true">Read article <span>→</span></span>
+        </a></li>
+        <li class="journal-entry" id="article-six-title"><a class="journal-card" tabindex="0" href="https://blackcontinuity.com/journal/toni-morrison-beloved-margaret-garner-history.html" aria-labelledby="card-number-06 card-title-06">
+          <span class="journal-card-number" id="card-number-06">Article 06</span>
+          <h3 id="card-title-06">Why Toni Morrison Wrote Beloved: The True History Behind the Novel</h3>
+          <p>Margaret Garner's 1856 case, Frederick Douglass's response, and the historical record behind Toni Morrison's novel.</p>
+          <span class="journal-card-cue" aria-hidden="true">Read article <span>→</span></span>
+        </a></li>
+        <li class="journal-entry" id="article-seven-title"><a class="journal-card" tabindex="0" href="https://blackcontinuity.com/journal/octavia-butler-parable-of-the-sower-predictions.html" aria-labelledby="card-number-07 card-title-07">
+          <span class="journal-card-number" id="card-number-07">Article 07</span>
+          <h3 id="card-title-07">Did Octavia Butler Predict America's Future?</h3>
+          <p>Explore the warnings Octavia Butler wrote into Parable of the Sower in 1993 and why readers still return to them in 2026.</p>
+          <span class="journal-card-cue" aria-hidden="true">Read article <span>→</span></span>
+        </a></li>
+        <li class="journal-entry" id="article-eight-title"><span id="article" class="journal-anchor" aria-hidden="true"></span><a class="journal-card" tabindex="0" href="https://blackcontinuity.com/journal/nikki-giovanni-1970-letter-archive.html" aria-labelledby="card-number-08 card-title-08">
+          <span class="journal-card-number" id="card-number-08">Article 08</span>
+          <h3 id="card-title-08">A Letter From 1970 Reveals Why Nikki Giovanni Saved Her Story</h3>
+          <p>An unexpected letter, a decades-long archive, and the history of Black voices preserved for future generations.</p>
+          <span class="journal-card-cue" aria-hidden="true">Read article <span>→</span></span>
+        </a></li>
+        <li class="journal-entry"><span id="holiday-journals" class="journal-anchor" aria-hidden="true"></span><a class="journal-card" tabindex="0" href="https://blackcontinuity.com/journal/thanksgiving-the-history-we-were-never-taught.html" aria-labelledby="card-number-09 card-title-09">
+          <span class="journal-card-number" id="card-number-09">Article 09</span>
+          <h3 id="card-title-09">Thanksgiving: The History We Were Never Taught</h3>
+          <p>A harvest gathering, a national holiday and the people whose stories are often left out.</p>
+          <span class="journal-card-cue" aria-hidden="true">Read article <span>→</span></span>
+        </a></li>
+      </ol>
+      <p class="journal-browse-promise"><strong>Our promise:</strong> The story follows the evidence. The evidence does not follow the story.</p>
       <section class="upcoming" aria-labelledby="upcoming-title"><div class="kicker">Coming Soon</div><h2 id="upcoming-title">More Historical Discoveries Are Coming.</h2><p>Join our free reader community to receive updates when the next investigation is ready.</p><a class="button" href="https://blackcontinuity.com/index.html#join">Join Free for New Article Updates</a><p class="coming-note">Every Journal article remains free to read. Confirm your email to complete signup.</p></section>
       <section class="journal-updates" id="publishing-updates" aria-labelledby="publishing-updates-heading">
         <div class="kicker">Publishing Updates</div>
@@ -112,20 +152,11 @@
         <p>For now, explore the Journal investigations above. Further publishing updates will be shared as they are ready.</p>
       </section>
     </div></section>
-    <section class="reading"><div class="story wrap" id="article">
-      <div class="kicker">From the archives · Article 8</div>
-      <h2>A Letter From 1970 Reveals Why Nikki Giovanni Saved Her Story</h2>
-      <p>When Boston University asked to save Nikki Giovanni's papers, the letter arrived on the same day as a rejection.</p>
-      <p>Our eighth investigation follows that exchange and the archive that opened to the public in 2026.</p>
-      <p><a class="button" href="https://blackcontinuity.com/journal/nikki-giovanni-1970-letter-archive.html">Read Article 8</a></p>
-      <div class="placeholder"><strong>START AT THE BEGINNING</strong><br>New to this series? <a href="https://blackcontinuity.com/journal/who-received-britains-slavery-compensation.html">Read Article 1 on Britain's slavery compensation system.</a></div>
-      <div class="source"><strong>Our promise:</strong> The story follows the evidence. The evidence does not follow the story.</div>
-    </div></section>
     <section class="cta"><div class="wrap">
       <div class="kicker">Discover · Connect · Continue</div><h2>Stay With the Story.</h2>
       <p>Follow Black Continuity as historical discoveries and publications take shape.</p>
       <a class="button" href="https://blackcontinuity.com/index.html#join">Join Black Continuity</a>
-      <p><small>Uses the existing BCPG signup journey. No separate mailing list.</small></p>
+      
     </div></section>
   </main>
   <footer><div class="wrap">BLACK CONTINUITY PUBLISHING GROUP · The Black Continuity Journal · Research in progress</div></footer>
