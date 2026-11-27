@@ -1,0 +1,36 @@
+/* BCPG Journal styles only. Included only by the Journal candidates. */
+.journal-skip{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 1rem;background:#f5efe3;color:#272018;text-decoration:underline}
+:focus-visible{outline:3px solid #9c6321;outline-offset:4px}
+header :focus-visible,.hero :focus-visible,footer :focus-visible{outline-color:#f4cf84}
+.journal-home .journal-skip{font:700 .88rem/1.5 Arial,sans-serif;padding:.7rem 0}
+.journal-home .header-inner{padding:14px 0;gap:.8rem}
+.journal-home nav a,.journal-back{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:.2em}
+.journal-home header{position:static}
+.journal-home .hero{padding:clamp(2.5rem,6vw,5rem) 0}
+.journal-home h1{font-size:clamp(2.65rem,7vw,5.5rem);line-height:1.02}
+.journal-home .paper{padding:clamp(2.5rem,6vw,4rem) 0}
+.journal-preview-notice{font:normal .875rem/1.5 Arial,sans-serif;background:#f1dfbc;color:#272018;padding:.7rem 5%;margin:0}
+.j-holidays{background:#f5efe3;color:#272018;padding:2.2rem 0;border-bottom:1px solid #b29a74}
+.j-holidays h2{font-size:clamp(1.8rem,4vw,2.65rem);font-weight:500;line-height:1.15;margin:0 0 .6rem}
+.j-holidays .grid{margin-top:1.2rem}
+.j-holiday-card{border:1px solid #b29a74;padding:1.25rem;background:#f8f2e7;min-width:0}
+.j-holiday-card h3{font-size:clamp(1.3rem,2.8vw,1.9rem);font-weight:500;line-height:1.2;margin:.45rem 0}
+.j-holiday-card a,.j-reading a,.j-toc a{color:#634315;text-decoration:underline;text-underline-offset:.17em}
+.j-holiday-card p{font-size:1rem;line-height:1.6;margin:.5rem 0 0;color:#4b4134}
+.j-reading{width:min(calc(100% - 2rem),68ch);font-size:clamp(1.075rem,1.1vw,1.175rem);margin-left:auto;margin-right:auto}
+.journal-article main article.j-reading{padding:2.65rem 0 4rem}
+.j-reading article,.j-reading p{font-size:inherit;line-height:1.75;max-width:100%;overflow-wrap:break-word}
+.j-reading h2{font-size:clamp(1.55rem,3.7vw,2.45rem);line-height:1.16;margin:1.8em 0 .55em;scroll-margin-top:1rem}
+.j-reading h2:first-child{margin-top:0}
+.j-reading [id^=source-]{scroll-margin-top:1rem}
+.j-toc{margin:1.6rem auto 0;background:#efe4cc;color:#272018;border-left:3px solid #9c6321;padding:.95rem 1.15rem}
+.j-toc summary{min-height:32px;font:700 1rem/1.6 Arial,sans-serif;cursor:pointer}
+.j-toc ol{margin:.45rem 0;padding-left:1.45rem;font:1rem/1.6 Arial,sans-serif}
+.j-toc li{padding:.3rem 0}
+.journal-article .j-backtop{display:inline-flex;align-items:center;min-height:44px;margin:0 auto 1.2rem}
+.journal-article h1,.journal-home h1,.journal-article h2,.journal-home h2,.journal-home h3{overflow-wrap:break-word}
+.journal-article .j-reading a{overflow-wrap:anywhere}
+@media(max-width:600px){.journal-home .header-inner{align-items:flex-start;padding:10px 0}.journal-home nav{gap:0 .85rem}.j-holiday-card{padding:1rem}.journal-article main article.j-reading{padding-top:1.65rem}}
+@media(prefers-reduced-motion:reduce){.journal-home,.journal-article{scroll-behavior:auto}.journal-home .card{transition:none}}
+
+:root{--journal-shared-style-loaded:1}
