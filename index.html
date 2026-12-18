@@ -264,6 +264,34 @@ body{overflow-x:hidden}
 </section>
 
 
+<section class="paper" id="watch" aria-labelledby="watch-title">
+  <div class="kicker">WATCH · START HERE</div>
+  <h2 id="watch-title">Who We Are</h2>
+  <p class="lead">Meet Black Continuity Publishing Group and see why we’re building a Global Classroom Without Walls.</p>
+  <details id="mission-trailer">
+    <summary style="cursor:pointer;width:fit-content;font-weight:700;margin:0 0 1rem">Load the 1-minute trailer</summary>
+    <div id="mission-trailer-player"></div>
+  </details>
+  <p><a href="https://www.youtube.com/watch?v=QWHijClkZ9c">Watch “Who We Are” on YouTube</a> · <a href="/journal/">Read a story in the Journal</a></p>
+  <script>
+    (() => {
+      const trailer = document.getElementById('mission-trailer');
+      const player = document.getElementById('mission-trailer-player');
+      if (!trailer || !player) return;
+      trailer.addEventListener('toggle', () => {
+        if (!trailer.open || player.firstElementChild) return;
+        const video = document.createElement('iframe');
+        video.title = 'Who We Are | Black Continuity Publishing Group';
+        video.src = 'https://www.youtube-nocookie.com/embed/QWHijClkZ9c';
+        video.referrerPolicy = 'strict-origin-when-cross-origin';
+        video.allowFullscreen = true;
+        video.style.cssText = 'display:block;width:min(100%,60rem);aspect-ratio:16/9;border:0;background:#0d1822';
+        player.appendChild(video);
+      });
+    })();
+  </script>
+</section>
+
 <section class="discovery-feature" id="featured-discovery">
   <div class="discovery-intro">
     <div class="inner">
